@@ -15,7 +15,7 @@ app.get('/', (req, res) => {
       'GET /': 'API 文档',
       'GET /api/products': '获取所有商品',
       'GET /api/products/:id': '获取单个商品',
-      'POST /api/products': '添加商品（待实现）'
+      'POST /api/products': '添加商品'
     }
   });
 });

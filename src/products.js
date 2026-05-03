@@ -12,4 +12,21 @@ function getById(id) {
   return products.find(p => p.id === id) || null;
 }
 
-module.exports = { getAll, getById };
+let nextId = 4;
+
+function generateId() {
+  return String(nextId++);
+}
+
+function create(data) {
+  const product = {
+    id: generateId(),
+    name: data.name,
+    price: data.price,
+    stock: data.stock || 0
+  };
+  products.push(product);
+  return product;
+}
+
+module.exports = { getAll, getById, create };
